@@ -11,7 +11,7 @@
       "note": "2 курс 'Фундаментальная и компьютерная лингвистика'",
       "email": "gnparsadanovgevondy@edu.hse.ru",
       "siteUrl": "https://github.com/vegsrap",
-      "photo": "images/my.jpeg",
+      "photo": "./images/my.jpeg",
       "alt": "Фотография студента"
     },
     {
@@ -20,7 +20,7 @@
       "note": "Руководитель образовательной программы",
       "email": "yalander@edu.hse.ru",
       "siteUrl": "https://www.hse.ru/staff/yulander/",
-      "photo": "images/lander.jpeg",
+      "photo": "./images/lander.jpeg",
       "alt": "Фотография руководителя"
     },
     {
@@ -29,7 +29,7 @@
       "note": "Менеджер образовательной программы",
       "email": "kastebletsova@edu.hse.ru",
       "siteUrl": "https://www.hse.ru/org/persons/1220716031",
-      "photo": "images/manager.jpg",
+      "photo": "./images/manager.jpg",
       "alt": "Фотография менеджера"
     }
   ]
