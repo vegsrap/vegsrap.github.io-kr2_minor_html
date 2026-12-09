@@ -1,0 +1,45 @@
+
+[
+    {
+        "img": "images/img1.jfif",
+        "vendor_code": "001",
+        "name": "Классический пиджак",
+        "price": 12900,
+        "description": "Элегантный пиджак для делового образа"
+    },
+    {
+        "img": "images/img2.jfif",
+        "vendor_code": "002",
+        "name": "Белая рубашка",
+        "price": 4900,
+        "description": "Базовая рубашка из качественного хлопка"
+    },
+    {
+        "img": "images/img3.jfif",
+        "vendor_code": "003",
+        "name": "Чёрные брюки",
+        "price": 6900,
+        "description": "Строгие брюки классического кроя"
+    },
+    {
+        "img": "images/img4.jfif",
+        "vendor_code": "004",
+        "name": "Кашемировое пальто",
+        "price": 24900,
+        "description": "Тёплое пальто с минималистичным дизайном"
+    },
+    {
+        "img": "images/img5.jfif",
+        "vendor_code": "005",
+        "name": "Трикотажный джемпер",
+        "price": 5900,
+        "description": "Мягкий джемпер для повседневного гардероба"
+    },
+    {
+        "img": "images/img6.jfif",
+        "vendor_code": "006",
+        "name": "Кожаный ремень",
+        "price": 3500,
+        "description": "Аксессуар из натуральной кожи"
+    }
+]
